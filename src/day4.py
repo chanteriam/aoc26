@@ -34,9 +34,16 @@ def calc_num_instructions(barcodes: list[str]) -> int:
 
     return num_instructions
 
-def solve() -> tuple:
+def solve(puzzle_to_solve: int = None) -> tuple:
     data = load_data("./data/day4.csv")
-    puzzle1 = calc_num_instructions(data.splitlines())
-    puzzle2 = calc_num_instructions([data.replace("\n", "")])
+
+    puzzle1 = None
+    puzzle2 = None
+
+    if puzzle_to_solve == 1 or puzzle_to_solve is None:
+        puzzle1 = calc_num_instructions(data.splitlines())
+
+    if puzzle_to_solve == 2 or puzzle_to_solve is None:
+        puzzle2 = calc_num_instructions([data.replace("\n", "")])
 
     return (puzzle1, puzzle2)

@@ -57,9 +57,16 @@ def rearrange_instructions(instructions: str):
 
     return rearranged
 
-def solve() -> tuple:
+def solve(puzzle_to_solve: int = None) -> tuple:
     data = load_data("./data/day2.csv")
-    puzzle1 = get_dist_travelled(data)
-    puzzle2 = get_dist_travelled(rearrange_instructions(data))
+
+    puzzle1 = None
+    puzzle2 = None
+    
+    if puzzle_to_solve == 1 or puzzle_to_solve is None:
+        puzzle1 = get_dist_travelled(data)
+    
+    if puzzle_to_solve == 2 or puzzle_to_solve is None:
+        puzzle2 = get_dist_travelled(rearrange_instructions(data))
 
     return (puzzle1, puzzle2)

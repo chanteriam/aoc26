@@ -7,7 +7,12 @@ python -m main
 You can also specify which day's solutions you want to see by running:
 
 ```
-python -m main --day <day int>
+python -m main --day [OPTIONAL] --puzzle [OPTIONAL]
 ```
 
-The following days are currently available: 1, 2, 3, 4, and part 1 of 5
+So to see the solution for day 4 puzzle 2, run:
+```
+python -m main --day 4 --puzzle 2
+```
+
+The following days are currently available: 1, 2, 3, 4, and part 1 of 5.

@@ -166,7 +166,6 @@ def get_button_press_sums(buttons: list[str], use_lexico_permute: bool = False, 
                 next_display_value = current_display
             else:
                 current_display = next_display_value
-            print(f"{''.join(combo[:i+1])} -> {current_display}")
             button_press_numbers.add(current_display)
     
     if use_lexico_permute:
@@ -178,7 +177,6 @@ def get_button_press_sums(buttons: list[str], use_lexico_permute: bool = False, 
             calc_button_presses(combo)
 
     button_press_sum = 0
-    print(button_press_numbers)
     for num in button_press_numbers:
         button_press_sum += num
 
@@ -186,9 +184,16 @@ def get_button_press_sums(buttons: list[str], use_lexico_permute: bool = False, 
             
 
 
-def solve():
+def solve(puzzle_to_solve: int = None) -> tuple:
     data = load_data("./data/day5.csv").split(" ")
-    puzzle1 = None # get_button_press_sums(data)
-    puzzle2 = get_button_press_sums(data, True, None)
+
+    puzzle1 = None
+    puzzle2 = None
+
+    if puzzle_to_solve == 1 or puzzle_to_solve is None:
+        puzzle1 = get_button_press_sums(data)
+    
+    if puzzle_to_solve == 2 or puzzle_to_solve is None:
+        puzzle2 = get_button_press_sums(data, True, None)
 
     return (puzzle1, puzzle2)

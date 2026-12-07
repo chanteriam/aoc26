@@ -20,9 +20,16 @@ def calc_day1(
 
     return top_calculation
 
-def solve() -> tuple:
+def solve(puzzle_to_solve: int = None) -> tuple:
     data = load_data("./data/day1.csv")
-    puzzle1 = calc_day1(data)
-    puzzle2 = calc_day1(data, highest=False)
+
+    puzzle1 = None
+    puzzle2 = None
+
+    if puzzle_to_solve == 1 or puzzle_to_solve is None:
+        puzzle1 = calc_day1(data)
+    
+    if puzzle_to_solve == 2 or puzzle_to_solve is None:
+        puzzle2 = calc_day1(data, highest=False)
 
     return (puzzle1, puzzle2)
