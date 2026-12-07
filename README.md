@@ -1,5 +1,5 @@
 ## Advent of Code - 2026
-My advent of code solutions for 2026. To see the solutions, cd into this repo and run:
+My [advent of code](https://adventofcode.com/2026) solutions for 2026. To see the solutions, cd into this repo and run:
 ```
 python -m main
 ```
