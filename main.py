@@ -39,7 +39,7 @@ def main():
     day = args.day
     puzzle = args.puzzle
 
-    if day > len(SOLUTIONS) or day <= 0:
+    if day and (day > len(SOLUTIONS) or day <= 0):
         print(f"Error: Invalid day inputted. --day must be one of these days: {available_days_str}")
         return -1
 
