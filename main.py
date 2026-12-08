@@ -11,8 +11,9 @@ SOLUTIONS = [
     day5,
 ]
 
-def display_day_solutions(day_solution_idx: int, puzzle: int = None):
+def display_day_solutions(day_solution_idx: int, puzzle: int = 0):
     print(f"Day: {day_solution_idx+1}")
+
     puzzle1, puzzle2 = SOLUTIONS[day_solution_idx](puzzle)
             
     if puzzle1:
