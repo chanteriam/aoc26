@@ -1,3 +1,5 @@
+from typing import Optional
+
 from src.utils import load_data
 
 def is_tree(pos: tuple, tree_map: list[str]) -> bool:
@@ -59,7 +61,7 @@ def count_squares(tree_map: list[str], include_rotated=False) -> int:
                 num_squares += get_num_squares((i, j), tree_map, include_rotated) 
     return num_squares
          
-def solve(puzzle_to_solve: int = None) -> tuple:
+def solve(puzzle_to_solve: Optional[int] = None) -> tuple:
     data = load_data("./data/day3.csv").splitlines()
     
     puzzle1 = None

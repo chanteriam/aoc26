@@ -1,6 +1,6 @@
-from itertools import product
+from typing import Optional
 
-from src.utils import load_data, ceildiv
+from src.utils import load_data
 
 WILDCARD_COLOR = "?"
 
@@ -34,7 +34,7 @@ def calc_num_instructions(barcodes: list[str]) -> int:
 
     return num_instructions
 
-def solve(puzzle_to_solve: int = None) -> tuple:
+def solve(puzzle_to_solve: Optional[int] = None) -> tuple:
     data = load_data("./data/day4.csv")
 
     puzzle1 = None

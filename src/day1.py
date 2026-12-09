@@ -1,10 +1,12 @@
+from typing import Optional
+
 from src.utils import load_data
 
 def calc_day1(
         data: str, 
         highest: bool = True, 
         n_top: int = 3
-    ) -> str:
+    ) -> int:
     data_lst = data.split("\n")
     data_map: dict = {}
     for container_id in data_lst:
@@ -20,7 +22,7 @@ def calc_day1(
 
     return top_calculation
 
-def solve(puzzle_to_solve: int = None) -> tuple:
+def solve(puzzle_to_solve: Optional[int] = None) -> tuple:
     data = load_data("./data/day1.csv")
 
     puzzle1 = None

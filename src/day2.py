@@ -1,3 +1,4 @@
+from typing import Optional
 
 from src.utils import load_data
 from constants import COLORS, NUM_COLORS, FINAL_COLOR_IDX
@@ -57,7 +58,7 @@ def rearrange_instructions(instructions: str):
 
     return rearranged
 
-def solve(puzzle_to_solve: int = None) -> tuple:
+def solve(puzzle_to_solve: Optional[int] = None) -> tuple:
     data = load_data("./data/day2.csv")
 
     puzzle1 = None
