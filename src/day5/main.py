@@ -100,10 +100,10 @@ def solve(puzzle_to_solve: int = 0) -> tuple:
     puzzle1 = None
     puzzle2 = None
 
-    if puzzle_to_solve == 1 or puzzle_to_solve == 0:
+    if puzzle_to_solve == 1 or puzzle_to_solve is None:
         puzzle1 = calculate_puzzle_1(data)
 
-    if puzzle_to_solve == 2 or puzzle_to_solve == 0:
+    if puzzle_to_solve == 2 or puzzle_to_solve is None:
         puzzle2 = calculate_puzzle2(data)
 
     return (puzzle1, puzzle2)

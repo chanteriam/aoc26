@@ -14,7 +14,7 @@ SOLUTIONS = [
 def display_day_solutions(day_solution_idx: int, puzzle: int = 0):
     print(f"Day: {day_solution_idx+1}")
 
-    puzzle1, puzzle2 = SOLUTIONS[day_solution_idx](puzzle)
+    puzzle1, puzzle2 = SOLUTIONS[day_solution_idx](puzzle or None)
             
     if puzzle1:
         print(f">> Puzzle 1: {puzzle1}")
