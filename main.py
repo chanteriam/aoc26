@@ -9,6 +9,7 @@ SOLUTIONS = [
     day3,
     day4,
     day5,
+    day6
 ]
 
 def display_day_solutions(day_solution_idx: int, puzzle: int = 0):
