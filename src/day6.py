@@ -115,8 +115,6 @@ def find_id_coords(connection_map: dict, base_coords: dict, id_to_find: int) -> 
            cur_connection_map = peel_grid(cur_connection_map)
            continue
 
-        
-
     # find overlapping connections
     overlapping_base_coords = set()
     for coord, connections in base_coord_connections.items():
@@ -124,8 +122,8 @@ def find_id_coords(connection_map: dict, base_coords: dict, id_to_find: int) -> 
             overlapping_base_coords.add(coord)
     
     # find corners and edges
-    _, corner_pieces = find_corner_edge_pieces(connection_map, 2)
-    _, edge_pieces = find_corner_edge_pieces(connection_map, 3)
+    _, corner_pieces = find_corner_edge_pieces(connection_map, True)
+    _, edge_pieces = find_corner_edge_pieces(connection_map)
 
     base_coords_corners = set(base_coords.keys()) & set(corner_pieces.keys())
     if base_coords_corners:
