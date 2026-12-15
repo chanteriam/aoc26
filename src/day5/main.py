@@ -94,7 +94,7 @@ def calculate_puzzle2(buttons: list[str], n_repeats: int = 0):
 
     return sum
 
-def solve(puzzle_to_solve: Optional[int] = None) -> tuple:
+def solve(puzzle_to_solve: Optional[int] = None, use_example: bool = False) -> tuple:
     data = load_data("./data/day5.csv").split(" ")
 
     puzzle1 = None
@@ -107,8 +107,6 @@ def solve(puzzle_to_solve: Optional[int] = None) -> tuple:
         puzzle2 = calculate_puzzle2(data)
 
     return (puzzle1, puzzle2)
-
-solve(1)
 
 if __name__=="__main__":
     puzzle1, puzzle2 = solve()

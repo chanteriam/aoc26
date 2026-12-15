@@ -58,7 +58,7 @@ def rearrange_instructions(instructions: str):
 
     return rearranged
 
-def solve(puzzle_to_solve: Optional[int] = None) -> tuple:
+def solve(puzzle_to_solve: Optional[int] = None, use_example: bool = False) -> tuple:
     data = load_data("./data/day2.csv")
 
     puzzle1 = None

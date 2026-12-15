@@ -34,7 +34,7 @@ def calc_num_instructions(barcodes: list[str]) -> int:
 
     return num_instructions
 
-def solve(puzzle_to_solve: Optional[int] = None) -> tuple:
+def solve(puzzle_to_solve: Optional[int] = None, use_example: bool = False) -> tuple:
     data = load_data("./data/day4.csv")
 
     puzzle1 = None

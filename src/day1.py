@@ -22,7 +22,7 @@ def calc_day1(
 
     return top_calculation
 
-def solve(puzzle_to_solve: Optional[int] = None) -> tuple:
+def solve(puzzle_to_solve: Optional[int] = None, use_example: bool = False) -> tuple:
     data = load_data("./data/day1.csv")
 
     puzzle1 = None

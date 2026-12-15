@@ -133,7 +133,7 @@ def find_id_coords(connection_map: dict, base_coords: dict, id_to_find: int) -> 
     return (0, 0)
 
 
-def solve(puzzle_to_solve: Optional[int] = None) -> tuple:
+def solve(puzzle_to_solve: Optional[int] = None, use_example: bool = False) -> tuple:
     data = load_data("./data/day6_example.txt").splitlines()
 
     puzzle1 = None
