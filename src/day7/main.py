@@ -1,10 +1,11 @@
 from typing import Optional
 
-from .utils import load_data
+from src.utils import load_data
 
 
 def solve(puzzle_to_solve: Optional[int] = None, use_example: bool = False) -> tuple:
-    data = load_data("./data/day7_example.csv")
+    fp = "./data/day7_example.csv" if use_example else "./data/day7.csv"
+    data = load_data(fp)
 
     puzzle1 = None
     puzzle2 = None
