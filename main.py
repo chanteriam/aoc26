@@ -5,7 +5,15 @@ parser = argparse.ArgumentParser(
     description="Parses input for the advent of code 2026 solutions."
 )
 
-SOLUTIONS = [day1, day2, day3, day4, day5, day6, day7]
+SOLUTIONS = [
+    day1, 
+    day2, 
+    day3, 
+    day4, 
+    day5, 
+    day6, 
+    day7,
+    day8,]
 
 
 def display_day_solutions(
@@ -39,7 +47,7 @@ def main():
     parser.add_argument(
         "--use-example",
         action="store_false",
-        hekp="Whether to use the example input. If no example input available, uses the real one.",
+        help="Whether to use the example input. If no example input available, uses the real one.",
     )
 
     args = parser.parse_args()
