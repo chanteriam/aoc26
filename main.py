@@ -46,7 +46,7 @@ def main():
 
     parser.add_argument(
         "--use-example",
-        action="store_false",
+        action="store_true",
         help="Whether to use the example input. If no example input available, uses the real one.",
     )
 
